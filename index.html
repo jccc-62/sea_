@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>海洋事務研究中心｜國立高雄科技大學</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 動態海洋背景（搭配 style.css 的 ocean.jpg 底圖、海浪、海鷗與氣泡） -->
+  <div class="ocean-bg" aria-hidden="true">
+    <div class="light-rays"></div>
+    <div class="light-reflection"></div>
+    <div class="wave wave-one"></div>
+    <div class="wave wave-two"></div>
+    <div class="wave wave-three"></div>
+
+    <!-- 右上角海鷗（獨立於導覽列下方、避開標題） -->
+    <svg class="seagulls" viewBox="0 0 360 120" fill="none">
+      <g class="gull gull-1" transform="translate(150, 42)">
+        <path class="wing-left" d="M0 0 C-14 -16, -28 -16, -40 -2 C-25 -6, -12 -4, 0 3 Z" fill="rgba(7, 81, 132, 0.68)"/>
+        <path class="wing-right" d="M0 0 C14 -18, 30 -16, 44 -4 C27 -6, 13 -4, 0 3 Z" fill="rgba(7, 81, 132, 0.68)"/>
+      </g>
+      <g class="gull gull-2" transform="translate(265, 68) scale(0.8)">
+        <path class="wing-left" d="M0 0 C-14 -16, -28 -16, -40 -2 C-25 -6, -12 -4, 0 3 Z" fill="rgba(7, 81, 132, 0.58)"/>
+        <path class="wing-right" d="M0 0 C14 -18, 30 -16, 44 -4 C27 -6, 13 -4, 0 3 Z" fill="rgba(7, 81, 132, 0.58)"/>
+      </g>
+      <g class="gull gull-3" transform="translate(75, 76) scale(0.66)">
+        <path class="wing-left" d="M0 0 C-14 -16, -28 -16, -40 -2 C-25 -6, -12 -4, 0 3 Z" fill="rgba(7, 81, 132, 0.52)"/>
+        <path class="wing-right" d="M0 0 C14 -18, 30 -16, 44 -4 C27 -6, 13 -4, 0 3 Z" fill="rgba(7, 81, 132, 0.52)"/>
+      </g>
+    </svg>
+
+    <div class="bubble bubble-one"></div>
+    <div class="bubble bubble-two"></div>
+    <div class="bubble bubble-three"></div>
+    <div class="bubble bubble-four"></div>
+    <div class="bubble bubble-five"></div>
+    <div class="bubble bubble-six"></div>
+  </div>
+
+  <!-- 導覽列 -->
+  <header class="header">
+    <a class="logo" href="#home" aria-label="海洋事務研究中心首頁">
+      <img
+        src="https://i.ibb.co/dwRQkrV6/910595394.png"
+        alt="海洋事務研究中心 Logo"
+      >
+      <span class="logo-text">
+        <strong>海洋事務研究中心</strong>
+        <small>Center for Marine Affairs Studies</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="開啟選單"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+    >
+      ☰
+    </button>
+
+    <nav class="nav" id="main-navigation" aria-label="主要導覽">
+      <a href="#news">最新消息</a>
+      <a href="#about">關於中心</a>
+      <a href="#events">研討會與活動</a>
+      <a href="#domains">下載專區</a>
+      <a href="#contact">聯絡我們</a>
+      <a class="english" href="#home">English</a>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <!-- 首頁標題 -->
+    <section class="hero" id="about">
+      <h1>海洋事務研究中心</h1>
+      <h2>Center for Marine Affairs Studies</h2>
+
+      <p class="school-name">
+        國立高雄科技大學 National Kaohsiung University of Science and Technology
+      </p>
+
+      <div class="news-pill" id="news">
+        <span class="news-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 3.2c-3.8 0-6.2 2.9-6.6 7.4-.2 2.1-.8 3.6-1.8 4.8-.4.5-.1 1.3.6 1.3h15.6c.7 0 1-.8.6-1.3-1-1.2-1.6-2.7-1.8-4.8-.4-4.5-2.8-7.4-6.6-7.4z"/>
+            <circle cx="12" cy="19.6" r="1.8"/>
+          </svg>
+        </span>
+        <strong>最新消息</strong>
+        <span class="news-divider">|</span>
+        <span>我們搬家了！誠摯歡迎您的蒞臨與指教</span>
+      </div>
+    </section>
+
+    <!-- 主影片 -->
+    <section class="main-video-section">
+      <div class="video-frame main-video-frame" id="mainPlayer">
+        <iframe
+          id="mainYoutube"
+          data-video-id="e2Wpd3mLwVQ"
+          title="海洋事務研究中心主影片"
+          src="https://www.youtube.com/embed/e2Wpd3mLwVQ?enablejsapi=1&controls=1&playsinline=1&mute=1&rel=0"
+          allow="autoplay; encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- 活動焦點與現場紀錄 -->
+    <section class="events" id="events">
+      <div class="section-title">
+        <span></span>
+        <div>
+          <h2>活動焦點與現場紀錄</h2>
+          <p>Latest Events &amp; Field Highlights</p>
+        </div>
+        <span></span>
+      </div>
+
+      <div class="event-carousel">
+        <button class="arrow prev" type="button" aria-label="上一張">‹</button>
+
+        <div class="event-window">
+          <div class="event-track">
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/ZRsfmr3x/mobileadv-7872-8534729-53407.png"
+                alt="種子教練模擬試教"
+              >
+              <p>種子教練模擬試教</p>
+            </article>
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/ZRDZxP7S/mobileadv-7755-4126781-00282.jpg"
+                alt="2026藍海共學力種子講師培訓營"
+              >
+              <p>2026藍海共學力：「社教館與原民學校OSS推廣行動」種子講師培訓營</p>
+            </article>
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/YB16c6wW/mobileadv-7754-6161230-00186.jpg"
+                alt="2026藍海共學力海洋科學序列教材原民學校入校教學"
+              >
+              <p>2026藍海共學力 海洋科學序列教材(OSS)原民學校入校教學</p>
+            </article>
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/HDdMPhsC/mobileadv-7295-9017398-98824.jpg"
+                alt="亞洲CoralWatch珊瑚礁保育親善大使基地課程發展國際工作坊"
+              >
+              <p>亞洲CoralWatch珊瑚礁保育親善大使基地課程發展國際工作坊</p>
+            </article>
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/Xr8sYdGb/mobileadv-7858-8343978-46875.jpg"
+                alt="2026亞洲CoralWatch珊瑚礁保育親善大使培訓工作坊"
+              >
+              <p>2026亞洲CoralWatch珊瑚礁保育 親善大使培訓工作坊-發展思考設計</p>
+            </article>
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/FkJDTBB4/mobileadv-7859-8230468-46857.jpg"
+                alt="2026亞洲CoralWatch珊瑚礁保育親善大使培訓工作坊"
+              >
+              <p>2026亞洲CoralWatch珊瑚礁保育 親善大使培訓工作坊-社區珊瑚保育展示</p>
+            </article>
+
+            <article class="event-card">
+              <img
+                src="https://i.ibb.co/Lzv1b308/mobileadv-7326-5063804-00083.jpg"
+                alt="攜手越南海事大學共探海洋永續"
+              >
+              <p>攜手越南海事大學共探海洋永續、學術交流與人才培育新契機</p>
+            </article>
+
+          </div>
+        </div>
+
+        <button class="arrow next" type="button" aria-label="下一張">›</button>
+      </div>
+
+      <div class="dots" aria-label="活動照片切換">
+        <button class="dot active" type="button" aria-label="第1張"></button>
+        <button class="dot" type="button" aria-label="第2張"></button>
+        <button class="dot" type="button" aria-label="第3張"></button>
+        <button class="dot" type="button" aria-label="第4張"></button>
+        <button class="dot" type="button" aria-label="第5張"></button>
+        <button class="dot" type="button" aria-label="第6張"></button>
+        <button class="dot" type="button" aria-label="第7張"></button>
+      </div>
+    </section>
+
+    <!-- 科技引航未來 -->
+    <section class="feature feature-tech">
+      <div class="feature-videos">
+        <div class="video-frame feature-video" id="technologyYoutubePlayer">
+          <iframe
+            id="technologyYoutube"
+            data-video-id="_oPq6mskYrI"
+            title="科技引航未來 YouTube 影片"
+            src="https://www.youtube.com/embed/_oPq6mskYrI?enablejsapi=1&controls=1&playsinline=1&mute=1&rel=0"
+            allow="autoplay; encrypted-media; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="feature-content">
+        <h3>產業．創新升級</h3>
+        <strong>以科技為引航；</strong>
+        <p>
+          以科技為引航，<br>
+          開創藍色經濟的新未來。
+        </p>
+        <a href="#domains">了解更多 →</a>
+      </div>
+    </section>
+
+    <!-- 漁鄉・價值再造 -->
+    <section class="feature feature-fisheries">
+      <div class="feature-content">
+        <h3>漁鄉・價值再造</h3>
+        <h3>挖掘職人精神</h3>
+        <p>
+          跟著鏡頭穿梭港灣，<br>
+          挖掘真實的漁村感動與職人精神。
+        </p>
+        <a href="#domains">了解更多 →</a>
+      </div>
+
+      <div class="video-frame feature-video" id="fisheriesPlayer">
+        <iframe
+          id="fisheriesYoutube"
+          data-video-id="JOFHMxAPk8A"
+          title="漁鄉・價值再造－挖掘職人精神"
+          src="https://www.youtube.com/embed/JOFHMxAPk8A?enablejsapi=1&controls=1&playsinline=1&mute=1&rel=0"
+          allow="autoplay; encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- 核心三大領域 -->
+    <section class="domains" id="domains">
+      <div class="section-title">
+        <span></span>
+        <div>
+          <h2>核心三大領域</h2>
+          <p>Core Research &amp; Educational Domains</p>
+        </div>
+        <span></span>
+      </div>
+
+      <div class="domain-grid">
+        <article class="domain-card">
+          <div class="domain-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="currentColor">
+              <path d="M26 56h12v-7.5c0-3.5 1.8-6.4 4.8-8.3l6.4-4.1c2.5-1.6 3.5-4.8 2.3-7.5l-2.6-5.8c-.7-1.6-2.6-2.3-4.2-1.6-1.6.7-2.3 2.6-1.6 4.2l1.8 4-4.7 3c-1.1.7-2 1.6-2.7 2.6V24l6.2-6.2c1.2-1.2 1.2-3.3 0-4.5-1.2-1.2-3.3-1.2-4.5 0L35.2 17v-6.5c0-1.8-1.4-3.2-3.2-3.2s-3.2 1.4-3.2 3.2V19l-4.6-4.6c-1.2-1.2-3.3-1.2-4.5 0-1.2 1.2-1.2 3.3 0 4.5l9 9v10.9c-1.2-2.2-3.1-4-5.5-5.2l-6.6-3.3-1.9-5.3c-.6-1.7-2.4-2.5-4.1-2-1.7.6-2.5 2.4-2 4.1l2.7 7.6c.4 1.1 1.2 2 2.3 2.5l8 4c2.8 1.4 4.4 4.2 4.4 7.3V56z"/>
+            </svg>
+          </div>
+          <strong>珊瑚礁保育</strong>
+          <small>Coral Reef Conservation</small>
+        </article>
+
+        <article class="domain-card">
+          <div class="domain-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="currentColor">
+              <path d="M10 15c0-2.2 1.8-4 4-4h14c2.4 0 4 1.5 4 3.8V49c-2.4-1.5-5.2-2.2-8.5-2.2H14c-2.2 0-4-1.8-4-4V15zm38-4h-8.5c-2.6 0-4.5 1.7-4.5 4v12.8l7.4-7.4 4.6 4.6L48 16.5V11zm0 11.2-6.8 6.8-4.5-4.5L34 27.2V49c2.4-1.5 5.2-2.2 8.5-2.2H50c2.2 0 4-1.8 4-4V22.2l-6 6z"/>
+              <path d="M10 47.5c3.5.3 15.8 1.2 22 4.5 6.2-3.3 18.5-4.2 22-4.5v3.5H10v-3.5z"/>
+            </svg>
+          </div>
+          <strong>海洋素養教育</strong>
+          <small>Marine Literacy Education</small>
+        </article>
+
+        <article class="domain-card">
+          <div class="domain-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="currentColor">
+              <path d="M33 9 18 33h15V9zm3 4v20h14L36 13z"/>
+              <path d="M14 37h36l-4.2 6.8c-.7 1.1-1.9 1.7-3.2 1.7H21.4c-1.3 0-2.5-.6-3.2-1.7L14 37z"/>
+              <path d="M12 50.5c2.2-2.4 4.6-2.4 6.8 0 2.2 2.4 4.6 2.4 6.8 0 2.2-2.4 4.6-2.4 6.8 0 2.2 2.4 4.6 2.4 6.8 0 2.2-2.4 4.6-2.4 6.8 0 1 .9 2 1.3 3 1.4v3.4c-2.2-.2-4-1.2-5.6-2.9-1.5 1.6-3.3 2.5-5.4 2.5s-3.9-.9-5.4-2.5c-1.5 1.6-3.3 2.5-5.4 2.5s-3.9-.9-5.4-2.5c-1.6 1.7-3.4 2.7-5.8 2.9v-3.4c1-.1 2-.5 3-1.4z"/>
+            </svg>
+          </div>
+          <strong>海洋安全教育</strong>
+          <small>Marine Safety Education</small>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="footer" id="contact">
+    <div class="footer-title">
+      <span class="footer-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+      </span>
+      國立高雄科技大學 海洋事務研究中心
+    </div>
+
+    <p>Center for Marine Affairs Studies, NKUST</p>
+
+    <div class="footer-info">
+      ☎ 電話：07-6011000 分機 31674
+    </div>
+
+    <div class="footer-info">
+      <span class="footer-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/>
+        </svg>
+      </span>
+      地址：高雄市楠梓區卓越路2-1號產業創新園區A棟3樓
+    </div>
+
+    <small>
+      © 國立高雄科技大學 海洋事務研究中心 版權所有 All Rights Reserved.
+    </small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
